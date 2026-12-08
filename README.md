@@ -120,6 +120,18 @@ int main() {
 ```
 
 ---
+## ✅ Тести програм
+10 Завдання
+
+<img width="418" height="140" alt="Screenshot 2026-12-08 160005" src="https://github.com/user-attachments/assets/bdfacf0b-7c36-4e7c-b08b-c97263a646f1" />
+
+11 Завдання
+
+<img width="382" height="93" alt="Screenshot 2026-12-08 160049" src="https://github.com/user-attachments/assets/3835e1e5-9dab-47f4-9231-cc34d4b548db" />
+
+12 Завдання
+
+<img width="224" height="64" alt="Screenshot 2026-12-08 160203" src="https://github.com/user-attachments/assets/5dc44993-bf6a-45a3-8e40-cb05bb4e8ed0" />
 
 ## ✅ Підсумок
 
